@@ -1,4 +1,3 @@
-// Second version
 #include "myclass.h"
 
 MyClass::MyClass() {

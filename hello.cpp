@@ -1,4 +1,3 @@
-// Second version
 #include <iostream>
 #include "myclass.h"
 
